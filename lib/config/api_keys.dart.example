@@ -1,0 +1,10 @@
+// Copy this file to api_keys.dart and fill in your real values.
+// api_keys.dart is in .gitignore — never commit real keys.
+class ApiKeys {
+  // OpenAI — https://platform.openai.com/api-keys
+  static const String openAiApiKey = 'YOUR_OPENAI_API_KEY';
+
+  // Supabase — Project Settings → API
+  static const String supabaseUrl = 'YOUR_SUPABASE_URL';
+  static const String supabaseAnonKey = 'YOUR_SUPABASE_ANON_KEY';
+}
